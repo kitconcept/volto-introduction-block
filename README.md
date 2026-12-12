@@ -221,7 +221,7 @@ The project is licensed under the MIT license.
 
 ## Credits
 
-<img alt="Deutsches Zentrum für Luft- und Raumfahrt" src="https://github.com/kitconcept/volto-slider-block/raw/main/dlr.svg" width="230px" />
+<img alt="Deutsches Zentrum für Luft- und Raumfahrt" src="https://github.com/kitconcept/volto-introduction-block/raw/main/dlr.svg" width="230px" />
 
 The development of this plugin has been kindly sponsored by the [German Aerospace Center (DLR)](https://dlr.de).
 
